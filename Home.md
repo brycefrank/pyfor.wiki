@@ -2,11 +2,7 @@
 
 ## Introduction
 
-Pyfor is a project intended to provide an open source Python module for processing and analyzing LiDAR data in the context of forest resources. Although many software tools exist that do this task, such as the US Forest Service published FUSION, none exist in the Python language and in the open source realm. Since Python and a large number of its relevant packages (or modules) are free and open source, development of pyfor will allow for broad access and development of LiDAR analysis tools, and bring LiDAR analytics of forest resources to a larger audience.
+pyfor is a project intended to provide an open source Python package for processing and analyzing LiDAR data in the context of forest resources and inventory. We develop pyfor with the goal of implementing a largely native Python library for free and open source use.
 
-## Functionality
-
-1. Bare earth model (BEM) generation from raw LiDAR point clouds (LAS support only).
-2. Point cloud height normalization.
-3. Shapefile (shp) clipping of point clouds.
+This wiki mainly serves as an index for Jupyter notebook samples. If you are looking for documentation please direct your attention [here <under construction>].
 
