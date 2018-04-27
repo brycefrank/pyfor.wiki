@@ -4,5 +4,9 @@ This wiki mainly serves as an index for Jupyter notebook samples. If you are loo
 
 ### Sample Index
 
+1. [Imports and Exports](https://github.com/brycefrank/pyfor/blob/master/samples/ImportsExports.ipynb)
+2. [Normalization](https://github.com/brycefrank/pyfor/blob/master/samples/Normalization.ipynb)
+3. [Canopy Height Models](https://github.com/brycefrank/pyfor/blob/master/samples/CanopyHeightModel.ipynb)
+
 
 
